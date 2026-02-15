@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HR AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chat-wrapper">
+
+    <div class="chat-header">
+        RAG HR Assistant
+    </div>
+
+    <div id="chat" class="chat-body"></div>
+
+    <div class="chat-footer">
+        <input type="text"
+               id="inputBox"
+               placeholder="Message HR AI..."
+               onkeydown="if(event.key==='Enter') sendMessage()">
+        <button onclick="sendMessage()">➤</button>
+    </div>
+
+    <div class="upload-bar">
+        <input type="file" id="pdfFile" accept=".pdf">
+        <button onclick="uploadPDF()">Upload PDF</button>
+        <span id="uploadStatus"></span>
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
